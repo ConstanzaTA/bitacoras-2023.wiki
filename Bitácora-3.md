@@ -1,0 +1,12 @@
+La tercera capacitación comenzó con el grupo uno exponiendo respecto al reconocimiento facial y su implementación, en particular, en los estadios. Luego de la conversación asociada a la presentación ya mencionada, se dio inicio a la actividad del día; el test de manejo de los duckiebots utilizando ROS. 
+
+Lo primero que hubo que hacer fue actualizar la copia del repositorio de "test de manejo" el cual se encontraba en github. Mi grupo comenzó algo tarde en relación a los otros pues ingresamos con una cuenta que no habíamos ocupado la clase pasada por lo que no estaba el repositorio forkeado. A continuación decidimos ocupar mi cuenta sin embargo tuve un par de inconvenientes con la contraseña. Una vez resueltos, conectamos el quakiemovil al computador y comenzamos a dar ideas respecto a qué botones asignar a qué funciones (debía avanzar, retroceder, girar y tener un freno de emergencia). Desde ROS buscamos en el training_pkg el joy_challenge.py para modificarlo y vincular los botones o palancas correspondientes del control de Xbox a las funciones ya mencionadas de la siguiente forma:
+* RT : avanzar
+* LT : retroceder
+* L : girar 
+* x : freno de emergencia
+Al final de la capacitación pudimos hacer una prueba rápida del funcionamiento del quakiemovil y el único error fue que a la hora de codificar nos confundimos con los signos con lo que en lugar de ir hacia adelante, retrocedía, en lugar de girar a la izquierda, lo hacía a la derecha y vice versa (mentalmente yo tenía invertido el adelante y atrás del quackiemovil). Esto sin embargo se soluciona al añadirle un "*-1" a las funciones del nodo. 
+
+La capacitación de ROS fue fundamental para poder realizar la actividad dado que repasamos algunos conceptos y fuimos capaces de ir aplicándolos sobre la marcha. Sin esta, podríamos haber realizado un código pero no habríamos comprendido qué estábamos haciendo y en caso de cualquier error (como el mencionado más arriba) no habríamos podido determinar el origen del problema, al menos no con tanta facilidad. Podríamos haber asumido que había un error en el talker por ejemplo. También nos ayudó a identificar dónde se encontraba cada botón y palanca en las listas buttons y axes. 
+
+Fue complicado en un principio entender qué teníamos que hacer en ROS pero conforme fuimos avanzando, también asimilábamos los nuevos contenidos. Finalmente fue muy emocionante ver que el código funcionaba en su mayoría de buena forma.
