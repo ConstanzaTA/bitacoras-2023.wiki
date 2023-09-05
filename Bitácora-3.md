@@ -5,6 +5,7 @@ Lo primero que hubo que hacer fue actualizar la copia del repositorio de "test d
 * LT : retroceder
 * L : girar 
 * x : freno de emergencia
+
 Al final de la capacitación pudimos hacer una prueba rápida del funcionamiento del quakiemovil y el único error fue que a la hora de codificar nos confundimos con los signos con lo que en lugar de ir hacia adelante, retrocedía, en lugar de girar a la izquierda, lo hacía a la derecha y vice versa (mentalmente yo tenía invertido el adelante y atrás del quackiemovil). Esto sin embargo se soluciona al añadirle un "*-1" a las funciones del nodo. 
 
 La capacitación de ROS fue fundamental para poder realizar la actividad dado que repasamos algunos conceptos y fuimos capaces de ir aplicándolos sobre la marcha. Sin esta, podríamos haber realizado un código pero no habríamos comprendido qué estábamos haciendo y en caso de cualquier error (como el mencionado más arriba) no habríamos podido determinar el origen del problema, al menos no con tanta facilidad. Podríamos haber asumido que había un error en el talker por ejemplo. También nos ayudó a identificar dónde se encontraba cada botón y palanca en las listas buttons y axes. 
